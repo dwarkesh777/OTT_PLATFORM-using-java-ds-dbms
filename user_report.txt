@@ -1,0 +1,18 @@
+User ID | First Name | Middle Name | Last Name | Email | Password | Mobile No | Age | Subscription
+----------------------------------------------------------------------------------------------
+7859988312 | savaliya | dwarkesh | sanjaybhai | d@gmail.com | Dwarkesh@777 | 6363636363 | 18 | true
+9000000001 | John | A | Doe | john.doe1@gmail.com | Password@1 | 9000000001 | 25 | no
+9000000002 | Jane | B | Smith | jane.smith2@gmail.com | Password@2 | 9000000002 | 30 | no
+9000000003 | Robert | C | Johnson | robert.johnson3@gmail.com | Password@3 | 9000000003 | 28 | no
+9000000004 | Emily | D | Brown | emily.brown4@gmail.com | Password@4 | 9000000004 | 22 | no
+9000000005 | Michael | E | Clark | michael.clark5@gmail.com | Password@5 | 9000000005 | 27 | no
+9000000006 | Sarah | F | Davis | sarah.davis6@gmail.com | Password@6 | 9000000006 | 29 | no
+9000000007 | William | G | Miller | william.miller7@gmail.com | Password@7 | 9000000007 | 34 | no
+9000000008 | Jessica | H | Wilson | jessica.wilson8@gmail.com | Password@8 | 9000000008 | 21 | no
+9000000009 | David | I | Moore | david.moore9@gmail.com | Password@9 | 9000000009 | 24 | no
+9000000010 | Ashley | J | Taylor | ashley.taylor10@gmail.com | Password@10 | 9000000010 | 33 | no
+9000000011 | Anthony | K | Anderson | anthony.anderson11@gmail.com | Password@11 | 9000000011 | 32 | no
+9000000012 | Amanda | L | Thomas | amanda.thomas12@gmail.com | Password@12 | 9000000012 | 26 | no
+9000000013 | Joshua | M | Jackson | joshua.jackson13@gmail.com | Password@13 | 9000000013 | 23 | no
+9000000014 | Stephanie | N | White | stephanie.white14@gmail.com | Password@14 | 9000000014 | 31 | no
+9000000015 | Matthew | O | Harris | matthew.harris15@gmail.com | Password@15 | 9000000015 | 35 | no
